@@ -1,0 +1,36 @@
+# ============================================
+# Zero11 - 国内模板 (CN)
+# 全版本兼容：家庭版/专业版/企业版/教育版通用
+# 复制为 Urls.txt 后，把 PASTE 换成真实 SHA256
+# SHA256 获取: Get-FileHash 安装包.exe -Algorithm SHA256
+# ============================================
+
+# ---- 全球通用 ----
+VSCode_Url=https://code.visualstudio.com/sha/download?build=stable&os=win32-x64
+VSCode_SHA256=PASTE_VSCODE_SHA256_HERE
+
+Git_Primary_Id=Git.Git
+Git_Mirror_Url=https://mirrors.tuna.tsinghua.edu.cn/git-for-windows/v2.55.0.windows.1/Git-2.55.0-64-bit.exe
+Git_Mirror_SHA256=PASTE_GIT_SHA256_HERE
+
+Node_Url=https://npmmirror.com/mirrors/node/v22.17.0/node-v22.17.0-x64.msi
+Node_SHA256=PASTE_NODE_SHA256_HERE
+
+# ---- 国内特化 ----
+WeChat_Url=https://dldir1.qq.com/weixin/Windows/WeChatSetup_x64.exe
+WeChat_SHA256=PASTE_WECHAT_SHA256_HERE
+
+QQ_Url=https://dldir1.qq.com/qqfile/QQNT/QQNT-Win64/QQNT-Win64-Setup.exe
+QQ_SHA256=PASTE_QQ_SHA256_HERE
+
+Feishu_Url=https://sf3-scmcdn2-cn.feishucdn.com/lkb-static/setup/Feishu-win32-x64-setup.exe
+Feishu_SHA256=PASTE_FEISHU_SHA256_HERE
+
+WeCom_Url=https://dldir1.qq.com/exe/wework/WeCom_4.x.x.exe
+WeCom_SHA256=PASTE_WECOM_SHA256_HERE
+
+WPS_Url=https://wdl1.pcfg.cache.wps.cn/wps/download/ep/Latest/prome_9793_64.exe
+WPS_SHA256=PASTE_WPS_SHA256_HERE
+
+Yuanbao_Url=https://yuanbao.qq.com/download/Yuanbao_Setup_x64.exe
+Yuanbao_SHA256=PASTE_YUANBAO_SHA256_HERE

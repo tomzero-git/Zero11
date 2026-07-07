@@ -1,0 +1,23 @@
+# 构建产物
+*.iso
+*.wim
+*.esd
+MountDir/
+TempISO/
+dist/
+
+# 用户私有配置（含真实 Hash，不能上传）
+src/Urls.txt
+Zero11-*.zip
+
+# Windows
+Thumbs.db
+Desktop.ini
+$DirectoryName$
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

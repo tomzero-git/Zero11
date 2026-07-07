@@ -1,0 +1,33 @@
+# ============================================
+# Zero11 - 国际模板 (INT)
+# Compatible with all SKUs: Home/Pro/Enterprise/Education
+# Copy as Urls.txt, replace PASTE with real SHA256
+# ============================================
+
+# ---- Global ----
+VSCode_Url=https://code.visualstudio.com/sha/download?build=stable&os=win32-x64
+VSCode_SHA256=PASTE_VSCODE_SHA256_HERE
+
+Git_Primary_Id=Git.Git
+# (INT users: rely on winget; comment Git_Mirror_* if not needed)
+# Git_Mirror_Url=
+# Git_Mirror_SHA256=
+
+Node_Url=https://nodejs.org/dist/v22.17.0/node-v22.17.0-x64.msi
+Node_SHA256=PASTE_NODE_SHA256_HERE
+
+# ---- INT IMs ----
+Lark_Url=https://www.larksuite.com/api/client/downloads/win32/x64/LarkSetup.exe
+Lark_SHA256=PASTE_LARK_SHA256_HERE
+
+Slack_Url=https://slack.com/downloads/windows
+Slack_SHA256=PASTE_SLACK_SHA256_HERE
+
+Discord_Url=https://discord.com/api/download?platform=win
+Discord_SHA256=PASTE_DISCORD_SHA256_HERE
+
+WhatsApp_Url=https://web.whatsapp.com/desktop/windows/release/x64/WhatsAppSetup.exe
+WhatsApp_SHA256=PASTE_WHATSAPP_SHA256_HERE
+
+LibreOffice_Url=https://download.documentfoundation.org/libreoffice/stable/24.8.0/win/x86_64/LibreOffice_24.8.0_Win_x86-64.msi
+LibreOffice_SHA256=PASTE_LIBREOFFICE_SHA256_HERE
